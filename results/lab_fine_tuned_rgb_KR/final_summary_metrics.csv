@@ -1,0 +1,2 @@
+total_detected,total_ground_truth,total_true_positives,total_false_negatives,total_false_positives,global_precision,global_recall,global_f1_score,average_precision,average_recall,average_f1_score,precision_std,recall_std,f1_score_std
+27,27,14,13,13,0.5185185185185185,0.5185185185185185,0.5185185185185185,0.4488095238095238,0.5404761904761906,0.4228571428571429,0.41755574079902824,0.443032052845873,0.39625228455603007

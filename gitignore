@@ -1,0 +1,97 @@
+# ============================================================
+# Python
+# ============================================================
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+*.manifest
+*.spec
+pip-log.txt
+pip-delete-this-directory.txt
+
+# Unit test / coverage
+htmlcov/
+.tox/
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+.hypothesis/
+
+# Misc
+*.mo
+*.pot
+*.log
+local_settings.py
+instance/
+.webassets-cache
+.scrapy
+docs/_build/
+target/
+.ipynb_checkpoints
+.python-version
+celerybeat-schedule
+*.sage.py
+.env
+.venv
+venv/
+ENV/
+.spyderproject
+.spyproject
+.ropeproject
+/site
+.mypy_cache/
+
+# ============================================================
+# Lab microscopy data — NOT included in this repository.
+# These files are proprietary to NOVA Medical School Research
+# and may be available upon request from the data owners.
+# See README.md for details.
+# ============================================================
+
+# Raw fluorescence microscopy images (TIFF, CZI crops)
+datasets/lab/
+datasets/labtrain/images/
+datasets/labtest/images/
+
+# Ground truth annotation files (CSV, Excel)
+datasets/labtrain/excel_files/
+datasets/labtest/excel_files/
+
+# Trained model weights fine-tuned on lab data
+results/lab_fine_tuned_rgb_Ctrl/
+results/lab_fine_tuned_rgb_KR/
+
+# Temporary/lock files
+~$*
+
+# ============================================================
+# Large binary files from original DoGNet datasets
+# (included in the original DoGNet repo; omitted here to keep
+# repo size manageable — download from the original source)
+# ============================================================
+datasets/collman15/*.npz
+datasets/collman15/*.npy
+datasets/weiler14/*.mat
+datasets/prism17/**/*.mat
+notebooks/*.t7
